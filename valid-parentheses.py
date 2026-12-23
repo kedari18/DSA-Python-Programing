@@ -30,3 +30,4 @@ obj = Solution()
 result = obj.isValid(s)
 
 print("Valid Parentheses:", result)
+    
